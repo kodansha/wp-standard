@@ -26,20 +26,20 @@
     }
   ],
   "require": {
-    "php": "~8.5.0",
+    "php": "~8.6.0",
     "composer/installers": "^2.0",
     "oscarotero/env": "^2.0",
     "roots/bedrock-autoloader": "^1.0",
     "roots/bedrock-disallow-indexing": "^2.0",
-    "roots/wordpress": "7.1.4",
+    "roots/wordpress": "7.2",
     "roots/wp-config": "^1.0",
     "vlucas/phpdotenv": "^5.5",
-    "koodimonni-language/ja": "7.1.4",
+    "koodimonni-language/ja": "7.2",
     "wp-plugin/wp-multibyte-patch": "2.9.3"
   },
   "require-dev": {
     "laravel/pint": "^1.0",
-    "pestphp/pest": "^4.0"
+    "pestphp/pest": "^4.0 || ^5.0"
   },
   "config": {
     "optimize-autoloader": true,
