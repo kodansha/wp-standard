@@ -5,7 +5,7 @@
 FROM node:22-slim AS node
 
 # ベースイメージ
-FROM ghcr.io/kodansha/bedrock:php8.3-fpm
+FROM ghcr.io/kodansha/bedrock:php8.6-fpm
 
 # 公式の Docker Node イメージから必要なファイルをコピーする
 # これは、deb パッケージのインストールに依存する依存関係パッケージのインストール (Python3) を避けるのと、
